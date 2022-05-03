@@ -9,4 +9,4 @@ In Epic global settings scroll down to the game specific ones, select this game 
 ```-language=“en”```
 
 # Study
-- [日本語](nihongo)
+- [日本語](日本語)
