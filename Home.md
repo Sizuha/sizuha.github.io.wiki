@@ -1,7 +1,7 @@
 # Game
-- [Cyberpunk2077]()
-- [Rune Factory 5]()
-- [Tiny Tina's Wonderland]()
+- [Cyberpunk2077](Cyberpunk2077)
+- [Rune Factory 5](Rune Factory 5)
+- [Tiny Tina's Wonderland](Tiny Tina's Wonderland)
 
 ## How to change the game's language from Epic?
  
