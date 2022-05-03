@@ -1,4 +1,4 @@
-# Game
+# Games
 - [Cyberpunk2077](Cyberpunk2077)
 - [Rune Factory 5](Rune_Factory_5)
 - [Tiny Tina's Wonderland](Tiny_Tina's_Wonderland)
