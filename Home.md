@@ -1,6 +1,6 @@
 # Games
 - [Cyberpunk2077](Cyberpunk2077)
-- [Rune Factory 5](Rune_Factory_5)
+- [Rune Factory 5](Rune-Factory-5)
 
 ## How to change the game's language from Epic?
  
