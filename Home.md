@@ -1,6 +1,7 @@
 # Games
 - [Cyberpunk2077](Cyberpunk2077)
 - [Rune Factory 5](Rune-Factory-5)
+- [Empire of Sin](Empire-of-Sin)
 
 # 문제 및 해결
 
